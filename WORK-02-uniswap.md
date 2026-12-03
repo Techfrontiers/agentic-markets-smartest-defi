@@ -7,7 +7,7 @@
 ## 1. โจทย์
 
 - งาน: **ETHGlobal Agentic Markets** (ออนไลน์, 3–10 ธ.ค. 2026)
-- โจทย์: **Uniswap Foundation — $5,000** (สัดส่วนที่ 1/2/3 ยังไม่ได้เช็กจากหน้า Prizes ของงานนี้โดยตรง)
+- โจทย์: **Uniswap Foundation — $5,000** — สัดส่วนยืนยันจาก #partner-uniswap-foundation ใน Discord 4 ธ.ค. 00:14 น.: สาย From Scratch $3,000 (ที่ 1: 1,500 / ที่ 2: 1,000 / ที่ 3: 500) และสาย Continuity $2,000 (ที่ 1 และ 2 ทีมละ 1,000)
 - ชื่อรางวัล (ตามโครงสร้างรางวัล Uniswap ที่ใช้ทุกงาน): Best Uniswap API Integration
 - เดดไลน์ส่งงาน: **7 ธ.ค. 2026 00:00 น. (เวลาไทย)** — ส่งอะไรก็ได้ก่อนเดดไลน์ ไม่งั้นเสียมัดจำ 0.0025 ETH (~143 บาท)
 
@@ -26,11 +26,11 @@
 
 ## 4. เราต้องทำอะไร (checklist)
 
-- [ ] สมัคร Uniswap Developer Platform เอา API key (ของใหม่ — ต้องทำก่อนเริ่มสร้าง)
+- [x] สมัคร Uniswap Developer Platform เอา API key — เสร็จ 21:59 น. 3 ธ.ค. (บัญชีชื่อ sydear, อีเมล sydear@outlook.co.th; คีย์ "ETHGlobal Agentic Markets" 6 RPS + "Default key"; **ค่าคีย์ไม่เคยคัดลอกไว้ — เจ้าของต้องคัดจาก dashboard ใส่โปรเจกต์เอง**)
 - [ ] สร้างเอเจนต์ที่เรียก Uniswap API แลกจริงบน testnet (swap จริง + ใบเสร็จ tx)
 - [ ] เขียน FEEDBACK.md (เล่าตรงๆ ว่า API ใช้แล้วเจออะไร) + กรอกฟอร์ม feedback (ต้องใช้ชื่อ อีเมล Telegram ของเจ้าของ)
 - [ ] README ชี้โค้ด integration + repo สาธารณะ + วิดีโอเดโม 2-4 นาที (ภาษาอังกฤษ)
-- [ ] ส่งก่อน 7 ธ.ค. 00:00 น. (ไม่งั้นเสียมัดจำ)
+- [ ] ส่งก่อน 7 ธ.ค. 00:00 น. (เวลาไทย; = 6 ธ.ค. 17:00 UTC — ยืนยันจากหลายแหล่งแล้ว) ไม่งั้นเสียมัดจำ
 
 ## 5. ใช้เงินจริงไหม — ไม่ต้อง
 
@@ -90,9 +90,18 @@
 ## 8. งานที่ยังเปิดอยู่ (รอตัดสินใจ)
 
 - [ ] ทิศทางหลักยังเป็นข้อ 1 — ข้อนี้เป็นตัวเลือกที่ 2 เท่านั้น
-- [ ] ยังไม่ได้สมัคร Uniswap Developer Platform / ยังไม่มี API key
+- [x] Uniswap Developer Platform + API key — เสร็จแล้ว (21:59 น. 3 ธ.ค.)
+- [x] เหรียญ testnet บนกระเป๋า MENA (`0xE9cc9055b1137f25722c1D321fBB58033Fb1f098`) — ครบทั้ง 3 เครือข่ายแล้ว (00:30 น. 4 ธ.ค.): **Sepolia 0.30 ETH** (0.35 หลังฟาร์ม ลบ 0.05 ที่บริดจ์ออก — tx ฝากยืนยันบน Etherscan), **Base Sepolia 0.1007 ETH**, **Unichain Sepolia 0.05 ETH** ✓ (ยืนยันบนเชนผ่าน RPC ทางการ 00:30 น.) — ฟาร์มเพิ่ม 00:21–00:25 น. สำเร็จ (ETHGlobal faucet Sepolia +0.1, PoW faucet +0.1, ETHGlobal faucet Base Sepolia +0.1); faucet Unichain ของ ETHGlobal กด Claim 3 ครั้ง (00:04, 00:06, 00:17–00:18 น.) error ฝั่งเว็บทุกครั้ง — แก้ด้วยบริดจ์แทน
+- [x] บริดจ์ 0.05 Sepolia ETH → Unichain Sepolia — **สำเร็จ 00:28–00:29 น.** ผ่าน Superbridge Testnets (testnets.superbridge.app; app.unichain.org เปิดไม่ได้ DNS หาไม่พบ) — ฝาก tx `0x51d541da817d74b7eabcbc77ee0b6b068c1eb55cade5e1dac722ebbcbe1e828a` (Sepolia, Success บล็อก 12264365), relay tx `0xd777d50b357fb6e49d0f47b818f0545e8c49eac83449f22952e427c32884238c` (Unichain Sepolia, Success บล็อก 69466518) — MetaMask บนคอมไม่เด้งหน้าต่างเอง ต้องให้เจ้าของกดไอคอน MetaMask อนุมัติเชื่อมต่อ + ยืนยันธุรกรรมเองทั้ง 2 รอบ
 - [ ] ยังไม่รู้ว่า testnet pool มีสภาพคล่องพอให้ swap เดโมหรือเปล่า (ต้องเช็กตอนเริ่มสร้าง)
-- [ ] สัดส่วนเงินรางวัลที่ 1/2/3 ของข้อนี้ยังไม่ได้เช็กจากหน้า Prizes ของงานนี้โดยตรง
+- [x] สัดส่วนเงินรางวัลยืนยันแล้วจาก Discord 4 ธ.ค. 00:14 น.: From Scratch $3,000 (1,500/1,000/500), Continuity $2,000 (1,000×2)
+- [x] เวลาเริ่ม hacking **ยืนยันแล้ว 00:05 น. 4 ธ.ค.** — แดชบอร์ด ETHGlobal แสดงเวลา Asia/Bangkok ("All times are shown in your local time: Asia/Bangkok"): เริ่มแฮ็ก **ศุกร์ 4 ธ.ค. 00:00 น. เวลากรุงเทพฯ** (ไม่ใช่เที่ยงคืน UTC; = 17:00 UTC 3 ธ.ค.) ส่งโปรเจกต์ **จันทร์ 7 ธ.ค. 00:00 น. เวลากรุงเทพฯ** (= 17:00 UTC 6 ธ.ค.)
+
+## 9. เรื่องกระเป๋า (อัปเดต 3–4 ธ.ค.)
+
+- กระเป๋า SD 2 (`0xcdd5…D102`, บัญชี import) **หายถาวร** — เจ้าของกด Reset wallet บน MetaMask มือถือ 23:18 น. 3 ธ.ค. แล้วไม่มี private key สำรอง; เงินในนั้น ~$2
+- MENA คือกระเป๋าหลักสำหรับงานนี้แล้ว (Primary + Verified บนโปรไฟล์ ETHGlobal 23:46 น.)
+- ETHGlobal ตอบเมล 00:00 น. 4 ธ.ค. (Pascal): **เงินคืน stake + เงินรางวัลส่งไปที่ Primary wallet** — เงินคืน 0.0025 ETH จะเข้า MENA ไม่ต้องทำอะไรเพิ่มแล้ว
 
 ## 9. งานของเอเจนต์ที่เข้ามาอ่านไฟล์นี้
 
